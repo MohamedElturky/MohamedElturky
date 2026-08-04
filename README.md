@@ -85,35 +85,15 @@ I'm continuously building new projects to improve my backend and full stack deve
 
 ---
 
-## 🎯 2026 Goals
-
-- ✅ Build high-quality full stack projects
-- ✅ Master ASP.NET Core
-- ✅ Improve problem-solving skills
-- ✅ Learn Docker and CI/CD
-- ✅ Contribute to open source
-- ✅ Prepare for software engineering interviews
-
----
-
-## 📈 Coding Profiles
-
-<!-- Replace these links -->
-
-- 💻 LeetCode: https://leetcode.com/your_username
-- 🟢 Codeforces: https://codeforces.com/profile/your_username
-- 🔵 HackerRank: https://www.hackerrank.com/your_username
-
----
 
 ## 🌐 Connect With Me
 
 <p>
-<a href="https://linkedin.com/in/your-linkedin">
+<a href="https://www.linkedin.com/in/mohamed-mostafa-sayed/">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
-<a href="mailto:your-email@gmail.com">
+<a href="mailto:m.mostafa0212@gmail.com">
 <img src="https://skillicons.dev/icons?i=gmail"/>
 </a>
 </p>
