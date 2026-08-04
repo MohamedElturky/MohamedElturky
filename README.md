@@ -13,9 +13,7 @@
 - 🎓 Software Engineering student at Alexandria University
 - 💻 Interested in Backend Development and Full Stack Engineering
 - 🌱 Currently learning **ASP.NET Core, React, SQL Server, Docker, and Data Structures & Algorithms**
-- 🚀 Working on personal and university projects to strengthen my development skills
 - 📚 Always looking to improve problem-solving and software design skills
-- ⚡ Goal: Become a highly skilled Software Engineer and build impactful software
 
 ---
 
