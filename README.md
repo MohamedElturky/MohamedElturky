@@ -74,14 +74,16 @@ ASP.NET Core · Entity Framework Core · React · SQL Server · REST APIs · Doc
 - Contribute to open source
 - Prepare for software engineering interviews
 
-<!-- Add your real links, then remove these comment markers
 ## 🌐 Connect With Me
-- [LinkedIn](https://linkedin.com/in/your-linkedin)
-- [Email](mailto:your-email@gmail.com)
-- [LeetCode](https://leetcode.com/your_username)
-- [Codeforces](https://codeforces.com/profile/your_username)
-- [HackerRank](https://www.hackerrank.com/your_username)
--->
+
+<p>
+  <a href="https://www.linkedin.com/in/mohamed-mostafa-sayed/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
+  <a href="mailto:m.mostafa0212@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" /></a>
+</p>
+
+## 📈 Coding Profiles
+
+- 💻 [LeetCode](https://leetcode.com/u/Mohamed_Elturky/)
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=MohamedElturky&color=blue&style=for-the-badge" alt="Profile views" /></p>
 <p align="center">Thanks for visiting my profile! ⭐</p>
