@@ -1,25 +1,80 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img src="./assets/hero-dark.svg" width="100%" alt="hero section of my GitHub profile" />
+  <img src="./assets/hero-dark.svg" width="100%" alt="Map of my projects grouped by language" />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
-  <img src="./assets/about-dark.svg" width="100%" alt="about section of my GitHub profile" />
-</picture>
+<h1 align="center">Hi 👋, I'm Mohamed Elturky</h1>
+<h3 align="center">Software Engineering Student | Backend Developer | Full Stack Enthusiast</h3>
+<p align="center">Passionate about building scalable applications, solving challenging programming problems, and continuously learning modern software development technologies.</p>
+
+## 👨‍💻 About Me
+
+- 🎓 Software Engineering student at Alexandria University
+- 💻 Interested in Backend Development and Full Stack Engineering
+- 🚀 Working on personal and university projects to strengthen my development skills
+- 📚 Always looking to improve problem-solving and software design skills
+- ⚡ Goal: Become a highly skilled Software Engineer and build impactful software
+
+## 🛠 Tech Stack
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=java,cs,cpp,python,js,ts,html,css" alt="Java, C#, C++, Python, JavaScript, TypeScript, HTML, CSS" />
+
+**Frameworks & Tools**
+
+<img src="https://skillicons.dev/icons?i=spring,dotnet,react,nodejs,tailwind,git,github,docker,vscode,visualstudio,postman" alt="Spring, .NET, React, Node.js, Tailwind, Git, GitHub, Docker, VS Code, Visual Studio, Postman" />
+
+## 🚀 Featured Projects
+
+### 🎬 Cinemate
+Movie social platform with movie streaming, forums, reviews, and synchronized watching.
+
+### 🎓 Student Management System
+Full stack application for managing students, trips, enrollments, and payments.
+**Tech stack:** ASP.NET Core, React, SQL Server
+
+### 🌍 Trip Management Platform
+Web application for managing university trips and student registrations.
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg" />
-  <img src="./assets/projects-dark.svg" width="100%" alt="projects section of my GitHub profile" />
+  <img src="./assets/projects-dark.svg" width="100%" alt="Pinned project cards" />
 </picture>
+
+## 📊 GitHub Stats
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg" />
-  <img src="./assets/languages-dark.svg" width="100%" alt="languages section of my GitHub profile" />
+  <img src="./assets/languages-dark.svg" width="100%" alt="Most used languages" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
-  <img src="./assets/activity-dark.svg" width="100%" alt="activity section of my GitHub profile" />
+  <img src="./assets/activity-dark.svg" width="100%" alt="Contribution activity and streaks" />
 </picture>
 
+## 📖 Currently Learning
+
+ASP.NET Core · Entity Framework Core · React · SQL Server · REST APIs · Docker · Data Structures & Algorithms · Clean Architecture
+
+## 🎯 2026 Goals
+
+- Build high-quality full stack projects
+- Master ASP.NET Core
+- Improve problem-solving skills
+- Learn Docker and CI/CD
+- Contribute to open source
+- Prepare for software engineering interviews
+
+<!-- Add your real links, then remove these comment markers
+## 🌐 Connect With Me
+- [LinkedIn](https://linkedin.com/in/your-linkedin)
+- [Email](mailto:your-email@gmail.com)
+- [LeetCode](https://leetcode.com/your_username)
+- [Codeforces](https://codeforces.com/profile/your_username)
+- [HackerRank](https://www.hackerrank.com/your_username)
+-->
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=MohamedElturky&color=blue&style=for-the-badge" alt="Profile views" /></p>
+<p align="center">Thanks for visiting my profile! ⭐</p>

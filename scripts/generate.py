@@ -4,8 +4,8 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 USER = os.environ.get("PROFILE_USER", "mohamedelturky")
-TAGLINE = "Software Engineering student | Backend, Cloud, Security"
-FEATURED = []   # e.g. ["Cinemate", "TaskAPI"]; empty = your most-starred repos
+TAGLINE = "Software Engineering Student | Backend Developer | Full Stack Enthusiast"
+FEATURED = []   # e.g. ["Cinemate", "TaskAPI"]; empty = your pinned repos, else most-starred
 OUT = Path(__file__).resolve().parent.parent / "assets"
 W = 900
 THEMES = {"dark": ("#0d1117", "#161b22", "#e6edf3", "#8b949e", "#30363d"),
@@ -16,6 +16,7 @@ QUERY = """query($login:String!){user(login:$login){name followers{totalCount}
  repositories(first:100,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC,orderBy:{field:PUSHED_AT,direction:DESC}){
   totalCount nodes{name description stargazerCount forkCount primaryLanguage{name color}
    languages(first:10){edges{size node{name color}}}}}
+ pinnedItems(first:6,types:REPOSITORY){nodes{... on Repository{name description stargazerCount forkCount primaryLanguage{name color}}}}
  contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}"""
 
 def fetch():
@@ -36,11 +37,14 @@ def parse(u):
             k = (e["node"]["name"], e["node"]["color"] or "#888888")
             sizes[k] = sizes.get(k, 0) + e["size"]
     total = sum(sizes.values()) or 1
-    cards = [{"name": r["name"], "desc": r["description"] or "No description yet",
+    def to_card(r):
+        return {"name": r["name"], "desc": r["description"] or "No description yet",
               "stars": r["stargazerCount"], "forks": r["forkCount"],
               "lang": (r["primaryLanguage"] or {}).get("name") or "Other",
-              "color": (r["primaryLanguage"] or {}).get("color") or "#888888"} for r in repos]
-    picked = [c for n in FEATURED for c in cards if c["name"] == n] or sorted(cards, key=lambda c: -c["stars"])
+              "color": (r["primaryLanguage"] or {}).get("color") or "#888888"}
+    cards = [to_card(r) for r in repos]
+    pinned = [to_card(r) for r in u["pinnedItems"]["nodes"]]
+    picked = [c for n in FEATURED for c in pinned + cards if c["name"].lower() == n.lower()] or pinned or sorted(cards, key=lambda c: -c["stars"])
     cal = u["contributionsCollection"]["contributionCalendar"]
     days = [d["contributionCount"] for w in cal["weeks"] for d in w["contributionDays"]]
     longest = run = 0
@@ -53,7 +57,7 @@ def parse(u):
         current += 1
     return {"name": u["name"] or USER, "followers": u["followers"]["totalCount"],
             "repos": u["repositories"]["totalCount"], "stars": sum(c["stars"] for c in cards),
-            "map": cards, "cards": picked[:4],
+            "map": cards, "cards": picked[:6],
             "langs": [(n, c, s * 100 / total) for (n, c), s in sorted(sizes.items(), key=lambda x: -x[1])[:5]],
             "weeks": [[d["contributionCount"] for d in w["contributionDays"]] for w in cal["weeks"][-26:]],
             "current": current, "longest": longest, "year": cal["totalContributions"]}
