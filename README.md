@@ -27,8 +27,15 @@
 
 ## 🚀 Featured Projects
 
-### 🎬 Cinemate
-Movie social platform with movie streaming, forums, reviews, and synchronized watching.
+### 🎬 [Cinemate](https://github.com/AbdelrahmanAmgad201/Cinemate) · Contributor
+Movie social platform with movie streaming, forums, reviews and synchronized watch parties. Content moderation never blocks a write: transactional outbox → Kafka → ONNX worker fleet.
+
+**Tech stack:** Spring Boot, Spring Cloud Gateway, PostgreSQL, Kafka, ONNX, Docker Compose
+
+### 🌌 [Universe](https://github.com/nhahub/NHA-4-168) · Full Stack Contributor
+Built the dashboards for multiple user roles, including students and admins, covering both front end and back end.
+
+**Tech stack:** .NET, TypeScript
 
 ### 🎓 Student Management System
 Full stack application for managing students, trips, enrollments, and payments.

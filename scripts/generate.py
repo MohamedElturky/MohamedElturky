@@ -6,6 +6,17 @@ from xml.sax.saxutils import escape
 USER = os.environ.get("PROFILE_USER", "mohamedelturky")
 TAGLINE = "Software Engineering Student | Backend Developer | Full Stack Enthusiast"
 FEATURED = []   # e.g. ["Cinemate", "TaskAPI"]; empty = your pinned repos, else most-starred
+# Used only when a repo has no description on GitHub
+DESCRIPTIONS = {
+    "NHA-4-168": "Universe (.NET): I built the student and admin dashboards, front end and back end",
+    "Cinemate": "Movie social platform: streaming, forums, reviews and synchronized watch parties",
+    "TaskAPI": "A REST API for creating and managing tasks",
+    "AI-model-for-quran-test-": "An AI model for testing Quran knowledge",
+    "Paint-Project": "A drawing application built in JavaScript",
+    "Email-Website": "A web-based email application",
+    "neetcode-submissions": "My solutions to NeetCode problems",
+    "Day7-OOPDemoLap": "Lab exercises on object-oriented programming in C#",
+}
 OUT = Path(__file__).resolve().parent.parent / "assets"
 W = 900
 THEMES = {"dark": ("#0d1117", "#161b22", "#e6edf3", "#8b949e", "#30363d"),
@@ -38,7 +49,7 @@ def parse(u):
             sizes[k] = sizes.get(k, 0) + e["size"]
     total = sum(sizes.values()) or 1
     def to_card(r):
-        return {"name": r["name"], "desc": r["description"] or "No description yet",
+        return {"name": r["name"], "desc": r["description"] or DESCRIPTIONS.get(r["name"], "No description yet"),
               "stars": r["stargazerCount"], "forks": r["forkCount"],
               "lang": (r["primaryLanguage"] or {}).get("name") or "Other",
               "color": (r["primaryLanguage"] or {}).get("color") or "#888888"}
@@ -67,7 +78,7 @@ def sample():
         return dict(name=name, lang=lang, color=color, desc=desc, stars=stars, forks=forks)
     J, P, S, N = ("Java", "#b07219"), ("Python", "#3572A5"), ("JavaScript", "#d4b200"), ("C#", "#8957e5")
     m = [c("Cinemate", *J, "Movie social platform: streaming, forums, reviews and watch parties", 3, 3),
-         c("AI-model-for-quran-test-", *P), c("TaskAPI", *N), c("Paint-Project", *S),
+         c("AI-model-for-quran-test-", *P, DESCRIPTIONS["AI-model-for-quran-test-"]), c("TaskAPI", *N, DESCRIPTIONS["TaskAPI"]), c("Paint-Project", *S, DESCRIPTIONS["Paint-Project"]),
          c("Email-Website", *J), c("neetcode-submissions", *P), c("Day7-OOPDemoLap", *N)]
     r = random.Random(7)
     return dict(name="Mohamed Mostafa", followers=11, repos=21, stars=6, map=m, cards=m[:4],
