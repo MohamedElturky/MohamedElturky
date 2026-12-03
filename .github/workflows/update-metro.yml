@@ -1,0 +1,42 @@
+name: Update Commit Metro
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 4 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/generate_metro.py"
+      - ".github/workflows/update-metro.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow
+        run: python -m pip install Pillow
+
+      - name: Generate animated metro map
+        env:
+          GITHUB_USERNAME: MohamedElturky
+        run: python scripts/generate_metro.py
+
+      - name: Commit updated animation
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/metro-map.gif
+          git diff --cached --quiet || git commit -m "chore: update animated commit metro"
+          git push

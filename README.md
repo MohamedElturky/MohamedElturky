@@ -1,95 +1,87 @@
-<h1 align="center">Hi 👋, I'm Mohamed Elturky</h1>
-<h3 align="center">Software Engineering Student | Backend Developer | Full Stack Enthusiast</h3>
+<div align="center">
+
+# Mohamed Elturky
+
+### Backend Developer in Progress · Software Engineering Student
+
+Building reliable software, learning by shipping, and getting better at problem solving.
+
+[![GitHub](https://img.shields.io/badge/GitHub-MohamedElturky-111827?style=for-the-badge&logo=github)](https://github.com/MohamedElturky)
+[![Profile Views](https://komarev.com/ghpvc/?username=MohamedElturky&style=for-the-badge&color=2563eb)](https://github.com/MohamedElturky)
+
+</div>
+
+---
+
+## `01` — Commit Metro
+
+Every line is a language. Every station is a repository.
 
 <p align="center">
-  Passionate about building scalable applications, solving challenging programming problems,
-  and continuously learning modern software development technologies.
+  <img src="assets/metro-map.gif" alt="Animated metro map of Mohamed Elturky's GitHub repositories" width="100%" />
 </p>
 
----
+> The map is regenerated from public GitHub repository data by GitHub Actions. It groups projects by their primary language and animates a train along each route.
 
-## 👨‍💻 About Me
+## `02` — Interchange
 
-- 🎓 Software Engineering student at Alexandria University
-- 💻 Interested in Backend Development and Full Stack Engineering
-- 🌱 Currently learning **ASP.NET Core, React, SQL Server, Docker, and Data Structures & Algorithms**
-- 📚 Always looking to improve problem-solving and software design skills
+<table>
+<tr>
+<td width="68%" valign="middle">
 
----
+### Mohamed Elturky
 
-## 🛠 Tech Stack
+Software engineering student at Alexandria University, Egypt.
 
-### Languages
+Currently focused on backend development, problem solving, APIs, databases, and building projects that turn concepts into working software.
 
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,cs,python,js,ts,html,css,sql" />
-</p>
+**Current direction:** Backend Development → Cloud Engineering → AWS Cloud Security.
 
-### Frameworks & Tools
+</td>
+<td width="32%" align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=MohamedElturky&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub statistics" width="100%" />
+</td>
+</tr>
+</table>
 
-<p>
-<img src="https://skillicons.dev/icons?i=dotnet,react,nodejs,tailwind,git,github,docker,vscode,visualstudio,postman" />
-</p>
+## `03` — Featured Stations
 
----
+| Station | Project | Focus |
+|:--:|---|---|
+| 01 | **TASKY** | Desktop task manager · Python · PyQt5 |
+| 02 | **Cinemate** | Movie social platform · Spring Boot · React |
+| 03 | **StudentManagement** | Student management backend · ASP.NET Core |
+| 04 | [Queueing-Systems](https://github.com/MohamedElturky/Queueing-Systems) | Queueing systems project |
 
+*The first three are based on projects discussed during development. Add their exact repository URLs once you confirm the repository names. The animated map discovers public repositories automatically.*
 
-## 🚀 Featured Projects
+## `04` — Lines
 
-### 🎓 Student Management System
-> Full Stack application for managing students, trips, enrollments, and payments.
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedElturky&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Most used languages" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=MohamedElturky&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub contribution streak" width="100%" />
+</div>
 
-**Tech Stack**
-- ASP.NET Core
-- React
-- SQL Server
+## `05` — Toolkit
 
----
+**Backend:** Java · Spring Boot · C# · ASP.NET Core · REST APIs
 
-### 🌍 Trip Management Platform
-> Web application for managing university trips and student registrations.
+**Frontend:** JavaScript · React · HTML · CSS
 
----
+**Databases & Tools:** MySQL · SQL Server · Git · Docker
 
-### 🤖 More Projects Coming Soon...
-I'm continuously building new projects to improve my backend and full stack development skills.
+**Currently improving:** Data Structures & Algorithms · OOP · System Design
 
----
+## `06` — Contact
 
-## 📖 Currently Learning
-
-- ASP.NET Core
-- Entity Framework Core
-- React
-- SQL Server
-- REST APIs
-- Docker
-- Data Structures & Algorithms
-- Clean Architecture
+- GitHub: [@MohamedElturky](https://github.com/MohamedElturky)
+- Location: Alexandria, Egypt
 
 ---
 
+<div align="center">
 
-## 🌐 Connect With Me
+*Every commit is a step. Every project is another station.*
 
-<p>
-<a href="https://www.linkedin.com/in/mohamed-mostafa-sayed/">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="mailto:m.mostafa0212@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-</p>
-
----
-
-<p align="center">
-
-![](https://komarev.com/ghpvc/?username=MohamedElturky&color=blue&style=for-the-badge)
-
-</p>
-
-<p align="center">
-Thanks for visiting my profile! ⭐
-</p>
+</div>
